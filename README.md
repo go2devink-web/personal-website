@@ -37,10 +37,15 @@ Change one value and the whole page follows. Use any hex colour, e.g. `#e8590c`.
 
 ## Status
 
-Live and published. Placeholder content — waiting for your real words.
+Published but not wanted — placeholder content, kept as a starting point.
+
+- Repo: https://github.com/go2devink-web/personal-website
+- Live: https://personal-website.smashy-karts.workers.dev
 
 ## Deploying again
 
 ```powershell
-wrangler pages deploy . --project-name personal-website
+wrangler deploy
 ```
+
+The site files live in `public/`. `wrangler.jsonc` tells Cloudflare to serve that folder as a static site.
